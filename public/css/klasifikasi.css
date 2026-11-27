@@ -1,0 +1,292 @@
+/* ============================================================
+   klasifikasi.css
+   Styles untuk halaman Informasi Hasil Klasifikasi (BK)
+   ============================================================ */
+
+/* ── Base ── */
+* {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ── Card & Divider ── */
+.bk-card {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #f0d6e8;
+    overflow: hidden;
+}
+
+.bk-divider {
+    border-bottom: 1px solid #f0d6e8;
+}
+
+/* ── Metric Cards ── */
+.metric-card {
+    border-radius: 10px;
+    padding: 13px 14px;
+    border: 1px solid #f0d6e8;
+    background: #fff;
+}
+
+.metric-card .mc-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #9d1550;
+    margin-bottom: 7px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.metric-card .mc-val {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.metric-card .mc-sub {
+    font-size: 11px;
+    margin-top: 4px;
+    color: #c4a0b4;
+}
+
+/* ── Chart Scroll Wrapper ── */
+.chart-scroll-wrap {
+    overflow-x: auto;
+    padding-bottom: 6px;
+}
+
+.chart-scroll-wrap::-webkit-scrollbar {
+    height: 4px;
+}
+
+.chart-scroll-wrap::-webkit-scrollbar-thumb {
+    background: #f0d6e8;
+    border-radius: 2px;
+}
+
+/* ── Filter Controls ── */
+.filter-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #9d1550;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.filter-input {
+    font-size: 12px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 8px;
+    border: 1px solid #f0d6e8;
+    background: #fff;
+    color: #4a0020;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.filter-input:focus {
+    border-color: #9d1550;
+    box-shadow: 0 0 0 3px rgba(157, 21, 80, 0.08);
+}
+
+.filter-input::placeholder {
+    color: #c4a0b4;
+}
+
+select.filter-input {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 24 24'%3E%3Cpath stroke='%239d1550' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 34px;
+    cursor: pointer;
+}
+
+/* ── Download Bar ── */
+.dl-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: #fce7f3;
+    border-radius: 8px;
+    border: 1px solid #f0d6e8;
+    margin: 10px 16px;
+}
+
+.dl-bar.hidden {
+    display: none;
+}
+
+.dl-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #9d1550;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.dl-btn:hover {
+    background: #7d1040;
+}
+
+/* ── Data Table ── */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.info-table th {
+    text-align: left;
+    font-size: 10px;
+    font-weight: 600;
+    color: #9d1550;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 9px 14px;
+    border-bottom: 1px solid #f0d6e8;
+    background: #fdf4f8;
+}
+
+.info-table td {
+    font-size: 12px;
+    padding: 10px 14px;
+    border-bottom: 1px solid #fce7f3;
+    color: #4a0020;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.info-table tr:last-child td {
+    border-bottom: none;
+}
+
+.info-table tr:hover td {
+    background: #fdf4f8;
+}
+
+/* ── Result Badges ── */
+.badge-bekerja {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 9px;
+    border-radius: 99px;
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+.badge-studi {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 9px;
+    border-radius: 99px;
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.badge-menganggur {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 9px;
+    border-radius: 99px;
+    background: #fefce8;
+    color: #a16207;
+}
+
+/* ── Misc Tags & Badges ── */
+.tag-kelas {
+    font-size: 11px;
+    color: #9d1550;
+    background: #fdf4f8;
+    border: 1px solid #f0d6e8;
+    padding: 2px 8px;
+    border-radius: 99px;
+}
+
+.sesi-badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 99px;
+    background: #fce7f3;
+    color: #9d1550;
+    border: 1px solid #f0d6e8;
+}
+
+/* ── Pagination ── */
+.page-btn {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 7px;
+    border: 1px solid #f0d6e8;
+    background: #fff;
+    color: #9d1550;
+    cursor: pointer;
+    transition: background 0.1s;
+}
+
+.page-btn.active {
+    background: #9d1550;
+    color: #fff;
+    border-color: #9d1550;
+}
+
+.page-btn:hover:not(.active) {
+    background: #fce7f3;
+}
+
+.page-btn:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+/* ── Chart Bars (dynamic height via CSS variable) ── */
+.chart-bar {
+    width: 14px;
+    border-radius: 3px 3px 0 0;
+}
+
+.chart-bar--bekerja {
+    background: #15803d;
+}
+
+.chart-bar--studi {
+    background: #3b82f6;
+}
+
+.chart-bar--menganggur {
+    background: #eab308;
+}
+
+/* ── Loading ── */
+#tbl-loading {
+    display: none;
+    text-align: center;
+    padding: 2.5rem;
+    color: #c4a0b4;
+    font-size: 13px;
+}

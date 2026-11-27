@@ -1,0 +1,205 @@
+/* =====================================================
+   dashboard.css
+   ===================================================== */
+
+/* ── LAYOUT ── */
+.layer {
+    background: #ffffff;
+    border: 0.5px solid rgba(157, 21, 80, 0.15);
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 24px rgba(74, 0, 32, 0.07);
+}
+
+/* ── PAGE HEADER ── */
+.layer > .mb-5 h2 {
+    color: #3b0018 !important;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.layer > .mb-5 p {
+    color: #7d3050 !important;
+}
+
+/* ── STAT CARD (3D) ── */
+.scard {
+    background: linear-gradient(145deg, #fff5f9, #fdeef5);
+    border: 1px solid rgba(157, 21, 80, 0.2);
+    border-radius: 10px;
+    padding: 14px;
+    position: relative;
+    transform: perspective(600px) rotateX(4deg) rotateY(-2deg);
+    transform-style: preserve-3d;
+    box-shadow:
+        0 2px 0 rgba(157, 21, 80, 0.18),
+        0 4px 0 rgba(157, 21, 80, 0.1),
+        0 8px 20px rgba(74, 0, 32, 0.1),
+        inset 0 1px 0 rgba(255,255,255,0.95);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: default;
+}
+.scard:hover {
+    transform: perspective(600px) rotateX(1deg) rotateY(-1deg) translateY(-3px);
+    box-shadow:
+        0 2px 0 rgba(157, 21, 80, 0.18),
+        0 4px 0 rgba(157, 21, 80, 0.1),
+        0 14px 30px rgba(74, 0, 32, 0.15),
+        inset 0 1px 0 rgba(255,255,255,0.95);
+}
+
+/* label atas scard */
+.scard .text-white\/35,
+.scard span.uppercase {
+    color: #9d5070 !important;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+}
+/* angka besar */
+.scard .text-2xl,
+.scard .text-lg {
+    color: #3b0018 !important;
+    font-weight: 800;
+}
+/* keterangan bawah */
+.scard .text-white\/25 {
+    color: #a06080 !important;
+}
+
+/* icon background */
+.scard .bg-pink-500\/15    { background: rgba(236, 72,  153, 0.15) !important; }
+.scard .bg-purple-500\/15  { background: rgba(168, 85,  247, 0.15) !important; }
+.scard .bg-emerald-500\/15 { background: rgba(16,  185, 129, 0.15) !important; }
+.scard .bg-amber-500\/15   { background: rgba(245, 158,  11, 0.15) !important; }
+
+/* ── INNER CARD ── */
+.inner-card {
+    background: #ffffff;
+    border: 1px solid rgba(157, 21, 80, 0.15);
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 2px 14px rgba(74, 0, 32, 0.06);
+}
+
+/* judul inner card */
+.inner-card .text-white {
+    color: #3b0018 !important;
+    font-weight: 700;
+}
+/* subjudul */
+.inner-card .text-white\/35 {
+    color: #9d5070 !important;
+}
+/* label distribusi (nama kelas) */
+.inner-card .text-white\/65 {
+    color: #5a1530 !important;
+    font-weight: 500;
+}
+/* total label */
+.inner-card .text-white\/25 {
+    color: #a06080 !important;
+}
+/* icon kosong */
+.inner-card .text-white\/15 {
+    color: rgba(74, 0, 32, 0.15) !important;
+}
+/* border pemisah */
+.inner-card .border-pink-900\/30 {
+    border-color: rgba(157, 21, 80, 0.15) !important;
+}
+/* total prediksi angka */
+.inner-card .font-bold.text-white {
+    color: #3b0018 !important;
+}
+
+/* ── NILAI DISTRIBUSI (angka jumlah) ── */
+.inner-card .text-emerald-400 { color: #047857 !important; font-weight: 700; }
+.inner-card .text-pink-400    { color: #9d1550 !important; font-weight: 700; }
+.inner-card .text-red-400     { color: #b91c1c !important; font-weight: 700; }
+
+/* ── BAR TRACK ── */
+.bar-track {
+    height: 6px;
+    background: rgba(74, 0, 32, 0.07);
+    border-radius: 4px;
+    overflow: hidden;
+}
+.bar-fill {
+    height: 6px;
+    border-radius: 4px;
+}
+
+/* ── DOT & BAR WARNA ── */
+.dot-bekerja,     .bar-bekerja     { background: #059669; }
+.dot-melanjutkan, .bar-melanjutkan { background: #9d1550; }
+.dot-menganggur,  .bar-menganggur  { background: #dc2626; }
+
+/* ── SESI ROW ── */
+.sesi-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(157, 21, 80, 0.12);
+    background: #fdf6f9;
+    margin-bottom: 6px;
+}
+.sesi-row .text-white {
+    color: #3b0018 !important;
+    font-weight: 600;
+}
+.sesi-row .text-white\/35 {
+    color: #9d5070 !important;
+}
+
+.sesi-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: rgba(157, 21, 80, 0.12);
+    color: #7d1040;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* ── TOMBOL PROSES BARU ── */
+.inner-card a[href*="proses"] {
+    border: 1px solid rgba(157, 21, 80, 0.35) !important;
+    background: rgba(157, 21, 80, 0.08) !important;
+    color: #7d1040 !important;
+    font-weight: 600;
+}
+.inner-card a[href*="proses"]:hover {
+    background: rgba(157, 21, 80, 0.15) !important;
+    color: #4a0020 !important;
+}
+
+/* ── PRED PILL ── */
+.pred-pill {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-left: 4px;
+    font-weight: 700;
+    display: inline-block;
+    letter-spacing: 0.01em;
+}
+.pred-pill-bekerja {
+    background: #d1fae5 !important;
+    color: #065f46 !important;
+    border: 1px solid rgba(5, 150, 105, 0.3);
+}
+.pred-pill-melanjutkan {
+    background: #fce7f3 !important;
+    color: #831843 !important;
+    border: 1px solid rgba(157, 21, 80, 0.25);
+}
+.pred-pill-menganggur {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+    border: 1px solid rgba(220, 38, 38, 0.25);
+}
